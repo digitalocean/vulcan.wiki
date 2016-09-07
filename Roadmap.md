@@ -4,10 +4,7 @@
 
 * [Metadata API](https://prometheus.io/docs/querying/api/#querying-metadata)
 * [All Label Matching Operators](https://prometheus.io/docs/querying/basics/#time-series-selectors)
-* [Label Relabeling](https://prometheus.io/docs/operating/configuration/#<relabel_config>)
-* [Automatic up metric](https://prometheus.io/docs/concepts/jobs_instances/#automatically-generated-labels-and-time-series)
-* [Kubernetes SD](https://prometheus.io/docs/operating/configuration/#<kubernetes_sd_config>)
-* [Static Config](https://prometheus.io/docs/operating/configuration/#<static_config>)
+* [Ingest Generic Remote Storage Write Path](https://github.com/prometheus/prometheus/releases/tag/v1.1.0)
 
 ## v0.2
 
